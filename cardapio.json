@@ -4,14 +4,14 @@
     "nome": "Cappuccino Gatinho",
     "preco": 14.9,
     "descricao": "Cappuccino cremoso com leite vaporizado e desenho de rostinho de gato na espuma.",
-    "imagem": "https://raw.githubusercontent.com/Felipe-Lindao/kitten-coffee-dados/main/imagens/produtos/01-cappuccino-gatinho.jpg"
+    "imagem": "01-cappuccino-gatinho.jpg"
   },
   {
     "id": 2,
     "nome": "Latte de Baunilha",
     "preco": 16.5,
     "descricao": "Café espresso combinado com leite cremoso e um toque suave de baunilha.",
-    "imagem": "https://raw.githubusercontent.com/Felipe-Lindao/kitten-coffee-dados/main/imagens/produtos/02-latte-de-baunilha.jpg"
+    "imagem": "02-latte-de-baunilha.jpg"
   },
   {
     "id": 3,
