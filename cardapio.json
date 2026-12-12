@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "nome": "Cappuccino Gatinho",
+    "preco": 14.9,
+    "descricao": "Cappuccino cremoso com leite vaporizado e desenho de rostinho de gato na espuma.",
+    "imagem": "https://raw.githubusercontent.com/Felipe-Lindao/kitten-coffee-dados/main/imagens/produtos/01-cappuccino-gatinho.jpg"
+  },
+  {
+    "id": 2,
+    "nome": "Latte de Baunilha",
+    "preco": 16.5,
+    "descricao": "Café espresso combinado com leite cremoso e um toque suave de baunilha.",
+    "imagem": "https://raw.githubusercontent.com/Felipe-Lindao/kitten-coffee-dados/main/imagens/produtos/02-latte-de-baunilha.jpg"
+  },
+  {
+    "id": 3,
+    "nome": "Miau Brownie",
+    "preco": 12.0,
+    "descricao": "Brownie de chocolate meio amargo, macio por dentro e com cobertura de chocolate.",
+    "imagem": "https://raw.githubusercontent.com/Felipe-Lindao/kitten-coffee-dados/main/imagens/produtos/03-miau-brownie.jpg"
+  },
+  {
+    "id": 4,
+    "nome": "Purrfect Cookie",
+    "preco": 8.5,
+    "descricao": "Cookie artesanal com gotas de chocolate e formato de patinha de gato.",
+    "imagem": "https://raw.githubusercontent.com/Felipe-Lindao/kitten-coffee-dados/main/imagens/produtos/04-purrfect-cookie.jpg"
+  },
+  {
+    "id": 5,
+    "nome": "Chá do Ronrom",
+    "preco": 10.0,
+    "descricao": "Chá de frutas vermelhas servido quente, com aroma delicado e sabor adocicado.",
+    "imagem": "https://raw.githubusercontent.com/Felipe-Lindao/kitten-coffee-dados/main/imagens/produtos/05-cha-do-ronrom.jpg"
+  },
+  {
+    "id": 6,
+    "nome": "Frappuccino Bigodes",
+    "preco": 18.9,
+    "descricao": "Bebida gelada de café com leite, gelo triturado, chantilly e calda de chocolate.",
+    "imagem": "https://raw.githubusercontent.com/Felipe-Lindao/kitten-coffee-dados/main/imagens/produtos/06-frappuccino-bigodes.jpg"
+  },
+  {
+    "id": 7,
+    "nome": "Cheesecat de Morango",
+    "preco": 15.0,
+    "descricao": "Cheesecake cremoso com base crocante de biscoito e cobertura de morangos.",
+    "imagem": "https://raw.githubusercontent.com/Felipe-Lindao/kitten-coffee-dados/main/imagens/produtos/07-cheesecat-de-morango.jpg"
+  },
+  {
+    "id": 8,
+    "nome": "Chocolate Quentinho",
+    "preco": 13.5,
+    "descricao": "Chocolate quente encorpado com leite e uma generosa camada de chantilly.",
+    "imagem": "https://raw.githubusercontent.com/Felipe-Lindao/kitten-coffee-dados/main/imagens/produtos/08-chocolate-quentinho.jpg"
+  },
+  {
+    "id": 9,
+    "nome": "Waffle Patinhas",
+    "preco": 17.0,
+    "descricao": "Waffle crocante por fora e macio por dentro, servido com morangos e Nutella.",
+    "imagem": "https://raw.githubusercontent.com/Felipe-Lindao/kitten-coffee-dados/main/imagens/produtos/09-waffle-patinhas.jpg"
+  },
+  {
+    "id": 10,
+    "nome": "Cupcake Gatuno",
+    "preco": 11.0,
+    "descricao": "Cupcake de baunilha com cobertura de buttercream e decoração de orelhinhas de gato.",
+    "imagem": "https://raw.githubusercontent.com/Felipe-Lindao/kitten-coffee-dados/main/imagens/produtos/10-cupcake-gatuno.jpg"
+  }
+]
